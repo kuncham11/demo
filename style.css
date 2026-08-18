@@ -1,0 +1,9 @@
+body{
+align-items: center;
+align-content: center;
+background-color: aliceblue;
+}
+button{
+    border-radius: 20px;
+    background-color: aqua;
+}
