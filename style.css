@@ -2,8 +2,14 @@ body{
 align-items: center;
 align-content: center;
 background-color: aliceblue;
+ display: flex;
+  justify-content: center; 
+  align-items: center;  
+    
+  
 }
 button{
     border-radius: 20px;
     background-color: aqua;
 }
+   
